@@ -475,4 +475,4 @@ elif page == "Chatbot":
 
 else:
     st.title("About this project")
-    st.write("This dashboard analyses official 2026 IPL ball-by-ball data. It is built with Python, Streamlit, and Pandas. The source code is available on [GitHub](https://github.com/yourusername/ipl-dashboard).")
+    st.write("This dashboard analyses official 2026 IPL ball-by-ball data. It is built with Python, Streamlit, and Pandas. The source code is available on [GitHub](https://github.com/lakshay2182/ipl-analysis-2026).")
